@@ -1,0 +1,26 @@
+Chandler portfolio prototype asset credits
+
+Photos illustrate the region and do not depict the fictional events or sites in this prototype. All photos were resized, center-cropped and encoded as WebP.
+
+hero.webp
+Sonoran Desert National Monument, Arizona, by John Craig / Bureau of Land Management Arizona. Public domain (U.S. federal government work).
+Source: https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(53723543176).jpg
+Public Domain Mark: https://creativecommons.org/publicdomain/mark/1.0/
+
+arts.webp
+Chandler AZ downtown, Arizona Avenue near Boston Street, by Ixnayonthetimmay. This adapted image is licensed under CC BY-SA 3.0 Unported.
+Source: https://commons.wikimedia.org/wiki/File:Chandler_AZ_downtown.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+
+outdoors.webp
+Sonoran Desert National Monument, Arizona, by John Craig / Bureau of Land Management Arizona. Public domain (U.S. federal government work).
+Source: https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(53723543731).jpg
+Public Domain Mark: https://creativecommons.org/publicdomain/mark/1.0/
+
+family.webp
+A.J. Chandler Park, Downtown Chandler, by Ixnayonthetimmay. This adapted image is licensed under CC BY-SA 3.0 Unported.
+Source: https://commons.wikimedia.org/wiki/File:AJ_Chandler_Park.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+
+dm-sans.woff2 and fraunces.woff2
+Latin variable font subsets served by Google Fonts, under the SIL Open Font License 1.1. Copies of the licenses are included as dm-sans-OFL.txt and fraunces-OFL.txt.
