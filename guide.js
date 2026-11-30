@@ -119,7 +119,7 @@ function eventCard(event) {
     make('h3', event.title),
     make('p', event.day),
     make('p', event.summary),
-    action('View event details', `View event: ${event.title}`, () => openEvent(event)),
+    action('View event', `View event: ${event.title}`, () => openEvent(event)),
   );
   card.append(frame, body);
   return card;
