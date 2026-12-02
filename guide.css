@@ -134,6 +134,7 @@ select, input { min-height: 44px; }
 #packet-form .button { justify-self: start; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 20px 26px; color: var(--muted); font-size: 13px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 18px; }
 
 @media (max-width: 1020px) {
   .wrap { width: calc(100% - 60px); }

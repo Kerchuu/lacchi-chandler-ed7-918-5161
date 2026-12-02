@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A Lacchi Software prototype for Chandler events, business sites and staff publishing.">
+  <meta name="theme-color" content="#f9f5ec">
+  <title>Chandler Guide | Lacchi Software Prototype</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <a class="skip" id="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#visit" data-route="visit"><span aria-hidden="true" class="brand-dot">✷</span><span>Chandler <small>Guide</small></span></a>
+      <nav aria-label="Demo sections">
+        <a id="nav-visit" href="#visit" data-route="visit" aria-current="page">Visit</a>
+        <a id="nav-business" href="#business" data-route="business">Business</a>
+        <a id="nav-staff" href="#staff" data-route="staff">Staff editor</a>
+      </nav>
+      <span class="prototype">Prototype</span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view-visit" data-view="visit">
+      <section class="wrap visit-hero" aria-labelledby="visit-heading">
+        <div class="hero-copy" data-enter>
+          <p class="eyebrow">Visit Chandler, Arizona</p>
+          <h1 id="visit-heading" tabindex="-1">Find your next Chandler outing.</h1>
+          <p class="intro">Make a plan for the weekend, from a morning walk to an evening downtown.</p>
+          <a class="button" href="#events" id="jump-events">Browse events <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-photo" data-enter>
+          <img src="assets/hero.webp" alt="Saguaro cacti and mountains in Arizona’s Sonoran Desert" width="1600" height="950" fetchpriority="high">
+        </div>
+      </section>
+      <section class="calendar wrap" id="events" aria-labelledby="events-heading">
+        <div class="section-heading">
+          <div><p class="eyebrow">Sample calendar</p><h2 id="events-heading" tabindex="-1">What's happening</h2></div>
+          <div class="filters" role="group" aria-label="Filter events">
+            <label for="event-when">When<select id="event-when"><option value="all">Any date</option><option value="weekend">December 5–6</option><option value="month">December 2026</option></select></label>
+            <label for="event-category">Category<select id="event-category"><option value="all">All categories</option><option value="arts">Arts &amp; culture</option><option value="outdoors">Outdoors</option><option value="family">Family</option></select></label>
+          </div>
+        </div>
+        <p class="results-text" id="event-count" role="status"></p>
+        <div class="event-grid" id="event-results"></div>
+      </section>
+    </div>
+
+    <div id="view-business" data-view="business" hidden>
+      <section class="wrap workspace-intro" aria-labelledby="business-heading">
+        <p class="eyebrow">Economic development</p>
+        <h1 id="business-heading" tabindex="-1">Find a place for your business.</h1>
+        <p class="intro">Compare sample sites by property type, size and employment district. Open a listing for zoning, access and a sample site packet.</p>
+      </section>
+      <section class="wrap workspace" aria-labelledby="sites-heading">
+        <div class="section-heading">
+          <div><p class="eyebrow">Site selection</p><h2 id="sites-heading">Available properties</h2></div>
+          <div class="filters property-filters" role="group" aria-label="Filter properties">
+            <label for="property-type">Property type<select id="property-type"><option value="all">All types</option><option value="industrial">Industrial</option><option value="office">Office</option><option value="retail">Retail</option></select></label>
+            <label for="property-size">Floor area<select id="property-size"><option value="all">Any size</option><option value="small">Under 20,000 sq ft</option><option value="medium">20,000–49,999 sq ft</option><option value="large">50,000+ sq ft</option></select></label>
+            <label for="property-district">District<select id="property-district"><option value="all">All districts</option><option value="west">West Chandler</option><option value="airpark">Airpark Area</option><option value="downtown">Downtown</option></select></label>
+          </div>
+        </div>
+        <p class="results-text" id="property-count" role="status"></p>
+        <div id="property-results" class="property-list"></div>
+      </section>
+    </div>
+
+    <div id="view-staff" data-view="staff" hidden>
+      <section class="wrap workspace-intro" aria-labelledby="staff-heading">
+        <p class="eyebrow">CMS prototype</p>
+        <h1 id="staff-heading" tabindex="-1">Review an event submission.</h1>
+        <p class="intro">Add visitor access details, preview the listing, then publish it to the sample calendar in this browser.</p>
+      </section>
+      <div class="wrap workspace editor-layout">
+        <form class="editor" id="draft-form" aria-labelledby="draft-heading">
+          <div class="editor-heading"><h2 id="draft-heading">Event draft</h2><span id="draft-state" class="state">Draft</span></div>
+          <label for="draft-title">Event title<input id="draft-title" type="text" value="Desert Sketchbook Walk" required maxlength="80"></label>
+          <label for="draft-summary">Event summary<textarea id="draft-summary" rows="3" required maxlength="260">Take a guided stroll and sketch plants and shapes along a short desert path. Bring a notebook and water.</textarea></label>
+          <label for="draft-access">Visitor access details<textarea id="draft-access" rows="3" required minlength="12" maxlength="260" aria-describedby="draft-hint">The route uses a firm, mostly level path. Rest areas are available at the start and midway point.</textarea></label>
+          <p id="draft-hint" class="hint">Include paths, seating, accommodation or other details a visitor needs to plan.</p>
+          <div class="button-row">
+            <button class="button secondary" id="preview-draft" type="submit">Preview draft</button>
+            <button class="button" id="publish-draft" type="button" disabled>Publish sample</button>
+          </div>
+          <p id="editor-status" class="notice" role="status"></p>
+        </form>
+        <aside class="editor-preview" aria-labelledby="preview-heading">
+          <p class="eyebrow">Public view</p>
+          <h2 id="preview-heading">Listing preview</h2>
+          <p id="preview-placeholder">Preview the draft to check how the title, summary and access details will appear.</p>
+          <div id="draft-preview" hidden></div>
+          <a href="#visit" data-route="visit" id="published-link" hidden>Open the event calendar <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="detail-dialog" class="detail" aria-labelledby="dialog-title">
+    <div class="dialog-sheet">
+      <button id="dialog-close" class="close" type="button" aria-label="Close details" autofocus>×</button>
+      <p class="eyebrow" id="dialog-label"></p>
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-body"></div>
+      <div id="packet-actions" hidden>
+        <button id="packet-request" class="button" type="button">Request sample site packet</button>
+        <form id="packet-form" hidden>
+          <label for="packet-email">Sample email address<input id="packet-email" type="email" placeholder="reviewer@example.com" autocomplete="off" required></label>
+          <p class="hint">This form stays in the prototype. Use any example email address.</p>
+          <button type="submit" class="button">Open sample packet</button>
+        </form>
+        <div id="packet-confirmation" class="notice" role="status" hidden></div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Chandler Guide · A Lacchi Software prototype. Listings and submissions are simulated.</p>
+      <div class="footer-links"><a href="index.html">Concept gallery</a><a href="assets/ASSETS.txt">Photo credits</a></div>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Enable JavaScript to try the prototype filters, listing details and editor.</p></noscript>
+</body>
+</html>
