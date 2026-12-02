@@ -26,12 +26,7 @@ dm-sans.woff2 and fraunces.woff2
 Latin variable font subsets served by Google Fonts, under the SIL Open Font License 1.1. Copies of the licenses are included as dm-sans-OFL.txt and fraunces-OFL.txt.
 
 Economic Development concept photos
-Regional and Chandler photographs are illustrative. All four are resized, cropped and encoded as WebP.
-
-business-campus.webp
-State Farm office campus at Marina Heights and Tempe Town Lake, Tempe, Arizona, by Rick Chung. This adapted image is licensed under CC BY-SA 2.0 Generic.
-Source: https://commons.wikimedia.org/wiki/File:State_Farm_Tempe_facility_-_Dec_20,_2016.jpg
-License: https://creativecommons.org/licenses/by-sa/2.0/
+These photographs of Chandler are illustrative. They are resized, cropped and encoded as WebP.
 
 business-industrial.webp
 Intel Fab 12, Fab 22 and Fab 32 semiconductor facilities in Chandler, Arizona, by neepster. This adapted image is licensed under CC BY-SA 2.0 Generic.
@@ -43,7 +38,7 @@ Downtown Chandler's Overstreet development at night, photographed by Ariauroic i
 Source: https://commons.wikimedia.org/wiki/File:Downtown_Chandler_in_2024.jpg
 License: https://creativecommons.org/licenses/by-sa/4.0/
 
-business-aerial.webp
-Regional aerial view of Downtown Phoenix, looking northeast, by DPPed. This adapted image is licensed under CC BY-SA 3.0 Unported.
-Source: https://commons.wikimedia.org/wiki/File:Downtown_Phoenix_Aerial_Looking_Northeast_(cropped).jpg
-License: https://creativecommons.org/licenses/by-sa/3.0/
+chandler-fashion-center.webp
+Aerial photograph of the Chandler Fashion Center by Hunter Trick (TrickHunter), taken in 2023. This adapted image is licensed under CC BY-SA 4.0 International.
+Source: https://commons.wikimedia.org/wiki/File:231119-12_Chandler_Fashion_Center.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/

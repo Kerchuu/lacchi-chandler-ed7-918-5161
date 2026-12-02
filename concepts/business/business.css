@@ -146,7 +146,6 @@ nav a:hover { text-decoration: underline; }
 .site-copy .button { margin-top: 24px; }
 .site-image { min-width: 0; position: relative; min-height: 410px; isolation: isolate; background: #bdcbbb; overflow: hidden; }
 .site-image .photo { position: absolute; inset: 0; }
-.campus-photo { background-image: url('../../assets/business-campus.webp'), url('../../assets/arts.webp'); background-position: 53% 46%; }
 .site-note {
   position: absolute;
   display: flex;
@@ -281,7 +280,7 @@ nav a:hover { text-decoration: underline; }
 .link-row { grid-column: 2; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 17px; margin-top: 14px; }
 .data-side { display: grid; grid-template-columns: 2.45fr 1fr; min-height: clamp(202px, 20vw, 288px); }
 .data-image { background: #cad3e5; overflow: hidden; min-height: 195px; }
-.aerial-photo { background-image: url('../../assets/business-aerial.webp'), url('../../assets/hero.webp'); background-position: center 50%; }
+.aerial-photo { background-image: url('../../assets/chandler-fashion-center.webp'); background-position: center 42%; }
 .snapshot { display: flex; flex-direction: column; justify-content: end; gap: 5px; padding: clamp(17px, 2.7vw, 41px); color: white; background: #213da3; }
 .snapshot strong { font-size: clamp(1.3rem, 3vw, 2.8rem); line-height: 1.06; letter-spacing: -.05em; }
 .snapshot span { font-size: .79rem; }

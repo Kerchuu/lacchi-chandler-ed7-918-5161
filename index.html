@@ -8,22 +8,12 @@
   <meta name="description" content="Eight homepage concepts for Chandler’s tourism and Economic Development websites, by Lacchi Software.">
   <title>Chandler Website Concepts | Lacchi Software</title>
   <link rel="stylesheet" href="gallery.css">
-  <script>
-    if (['#visit', '#business', '#staff', '#events'].includes(location.hash)) {
-      location.replace('experience.html' + location.hash);
-    }
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="./">Lacchi <strong>Software</strong></a>
-      <nav aria-label="Gallery sections">
-        <a href="#tourism">Tourism</a>
-        <a href="#economic">Economic development</a>
-        <a href="#alderwick">Alderwick</a>
-      </nav>
+      <p class="brand">Lacchi <strong>Software</strong></p>
     </div>
   </header>
 
@@ -32,10 +22,13 @@
       <div class="intro">
         <p class="eyebrow">Chandler website design study</p>
         <h1 id="gallery-title">Two websites.<br>Eight directions.</h1>
-        <p class="lede">Explore four redesigns for Visit Chandler and four starting points for a new Economic Development website.</p>
+        <p class="lede">Explore four concepts for Visit Chandler and four for a new Economic Development website.</p>
+        <div class="preview-note">
+          <strong>Concepts for review</strong>
+          <p>These prototypes show how Lacchi Software can build and support both sites. The final designs, content and integrations would be agreed with Chandler during discovery.</p>
+        </div>
         <div class="intro-links">
           <a class="button" href="#tourism">Explore the concepts <span aria-hidden="true">↓</span></a>
-          <a class="inline-link" href="experience.html">Try the interactive demo <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -98,6 +91,96 @@
           <div class="concept-body"><p class="tag">Market intelligence</p><h3>Chandler Market Brief</h3><p>Put district comparisons and research tools on the homepage.</p><span class="arrow" aria-hidden="true">↗</span></div>
         </a>
       </div>
+    </section>
+
+    <section class="code-study wrap" id="code-walkthrough" aria-labelledby="code-heading">
+      <header class="code-heading">
+        <p class="eyebrow">Code walkthrough</p>
+        <h2 id="code-heading">How we’d build and support the sites</h2>
+        <p>Three illustrative code examples show how we’d protect staff actions, simplify content updates and catch problems before visitors see them.</p>
+      </header>
+
+      <details class="code-topic" open>
+        <summary><span><strong>Security</strong><span>Check who can publish</span></span></summary>
+        <div class="code-grid">
+          <div class="code-explanation">
+            <p>A staff member presses <strong>Publish</strong>. The server checks their sign-in and whether they have permission to publish to that site.</p>
+            <ol>
+              <li>If permission is missing, the server refuses the change.</li>
+              <li>If permission is present, the server checks the draft, publishes it and records who did it.</li>
+            </ol>
+            <p class="code-takeaway">That gives Chandler control over who can change public information and a record of each update.</p>
+          </div>
+          <div class="code-panel">
+            <p>Illustrative JavaScript · Server permission check</p>
+            <pre><code>async function publishUpdate(request) {
+  const staff = await verifySession(request);
+  const { siteId, draftId } = request.params;
+
+  if (!staff || !canPublishFor(staff, siteId)) {
+    return reply(403);
+  }
+
+  return publishValidatedDraft({
+    siteId, draftId, publishedBy: staff.id
+  });
+}</code></pre>
+          </div>
+        </div>
+      </details>
+
+      <details class="code-topic">
+        <summary><span><strong>Ease of maintenance</strong><span>Update the information once</span></span></summary>
+        <div class="code-grid">
+          <div class="code-explanation">
+            <p>Say a concert moves from Friday to Saturday. Staff change the date in one event record.</p>
+            <ol>
+              <li>Every calendar layout reads the same set of approved events.</li>
+              <li>The list and card views each show the revised date from that record.</li>
+            </ol>
+            <p class="code-takeaway">Staff can keep information consistent across pages, and developers can update a layout without touching event records.</p>
+          </div>
+          <div class="code-panel">
+            <p>Illustrative JavaScript · One source for event records</p>
+            <pre><code>async function showCalendar(layout) {
+  const events = await eventStore.listPublished();
+
+  return layout === "cards"
+    ? renderEventCards(events)
+    : renderEventList(events);
+}</code></pre>
+          </div>
+        </div>
+      </details>
+
+      <details class="code-topic">
+        <summary><span><strong>Reliability</strong><span>Check updates before they go live</span></span></summary>
+        <div class="code-grid">
+          <div class="code-explanation">
+            <p>Before a release, we test a private preview. The checks confirm that key pages open and essential actions, such as submitting an inquiry, still work.</p>
+            <ol>
+              <li>A failed preview check stops the release and alerts support.</li>
+              <li>After release, we run the checks again. If a check fails, we restore the last working version and alert support.</li>
+            </ol>
+            <p class="code-takeaway">Testing before and after release helps keep important City services available during updates.</p>
+          </div>
+          <div class="code-panel">
+            <p>Illustrative JavaScript · Release and recovery checks</p>
+            <pre><code>async function release(candidate) {
+  const previous = await getLiveVersion();
+  const preview = await checkPreview(candidate);
+  if (!preview.ok) return alertSupport(preview);
+
+  await publish(candidate);
+  const live = await checkLiveSite();
+  if (!live.ok) {
+    await restoreVersion(previous);
+    await alertSupport(live);
+  }
+}</code></pre>
+          </div>
+        </div>
+      </details>
     </section>
   </main>
 

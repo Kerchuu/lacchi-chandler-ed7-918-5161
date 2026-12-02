@@ -11,14 +11,16 @@
   <meta name="description" content="An outdoor itinerary Chandler tourism homepage prototype by Lacchi Software.">
   <title>Desert Days | Chandler tourism prototype</title>
   <link rel="stylesheet" href="visit.css">
+  <link rel="stylesheet" href="../shared/features.css">
+  <script defer src="../shared/features.js"></script>
 </head>
 <body class="desert">
   <a class="skip" href="#main">Skip to main content</a>
   <header>
-    <div class="topline"><div class="shell topline-inner"><a href="../../index.html#tourism">← Concept gallery</a><span class="prototype">Prototype</span></div></div>
+    <div class="topline"><div class="shell topline-inner"><a href="../../index.html#tourism">← Gallery</a><span class="prototype">Design preview · Sample content</span></div></div>
     <div class="shell nav-inner">
       <a class="wordmark" href="#main">Desert Days</a>
-      <nav aria-label="Visitor navigation"><a href="#itinerary">Day itinerary</a><a href="../../experience.html#visit">Sample events</a></nav>
+      <nav aria-label="Visitor navigation"><a href="#itinerary">Day itinerary</a><a href="#sample-tools">Sample events</a></nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
@@ -28,7 +30,7 @@
         <div class="desert-content" data-enter>
           <h1 id="hero-title">A day in the desert.</h1>
           <p class="lede">Start with a morning walk, make time for lunch in downtown Chandler, and end the day outdoors.</p>
-          <a class="action" href="../../experience.html#visit">Find sample outdoor events <span aria-hidden="true">↗</span></a>
+          <a class="action" href="#sample-tools" data-sample-filter="outdoors">Find sample outdoor events <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
@@ -42,6 +44,7 @@
         </ol>
       </div>
     </section>
+    <div id="sample-tools" class="concept-tools shell" data-concept-tools="visit"></div>
   </main>
   <footer class="foot"><div class="shell"><p>Lacchi Software prototype. Itinerary and events are examples for review.</p><a href="../../assets/ASSETS.txt">Image and font credits</a></div></footer>
 </body>

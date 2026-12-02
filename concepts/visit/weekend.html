@@ -11,14 +11,16 @@
   <meta name="description" content="An events-first Chandler tourism homepage prototype by Lacchi Software.">
   <title>The Chandler Weekend | Tourism prototype</title>
   <link rel="stylesheet" href="visit.css">
+  <link rel="stylesheet" href="../shared/features.css">
+  <script defer src="../shared/features.js"></script>
 </head>
 <body class="weekend">
   <a class="skip" href="#main">Skip to main content</a>
   <header>
-    <div class="topline"><div class="shell topline-inner"><a href="../../index.html#tourism">← Concept gallery</a><span class="prototype">Prototype</span></div></div>
+    <div class="topline"><div class="shell topline-inner"><a href="../../index.html#tourism">← Gallery</a><span class="prototype">Design preview · Sample content</span></div></div>
     <div class="shell nav-inner">
       <a class="wordmark" href="#main">The Chandler Weekend</a>
-      <nav aria-label="Visitor navigation"><a href="../../experience.html#visit">Events</a><a href="#browse">Things to do</a></nav>
+      <nav aria-label="Visitor navigation"><a href="#sample-tools">Events</a><a href="#browse">Things to do</a><a href="#sample-tools-guide">Plan your visit</a></nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
@@ -26,18 +28,19 @@
       <div class="weekend-main" data-enter>
         <h1 id="hero-title">What’s on this weekend?</h1>
         <p class="lede">Go downtown for art and live music, or start the day outside. Find an event that fits your plans.</p>
-        <a class="action" href="../../experience.html#visit">Browse sample events <span aria-hidden="true">↗</span></a>
+        <a class="action" href="#sample-tools">Browse sample events <span aria-hidden="true">↓</span></a>
       </div>
       <figure class="frame" data-enter><img src="../../assets/arts.webp" alt="Shops and shaded sidewalks along Arizona Avenue in downtown Chandler" fetchpriority="high"></figure>
     </section>
     <nav class="shell weekend-links" aria-label="Browse sample activities" id="browse">
       <ul>
-        <li><a href="../../experience.html#visit">Arts and culture <span aria-hidden="true">↗</span></a></li>
-        <li><a href="desert.html">Outdoor itineraries <span aria-hidden="true">↗</span></a></li>
-        <li><a href="family.html">Family outings <span aria-hidden="true">↗</span></a></li>
+        <li><a href="#sample-tools" data-sample-filter="arts">Arts and culture <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#sample-tools" data-sample-filter="outdoors">Outdoor outings <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#sample-tools" data-sample-filter="family">Family outings <span aria-hidden="true">↓</span></a></li>
       </ul>
     </nav>
+    <div id="sample-tools" class="concept-tools shell" data-concept-tools="visit"></div>
   </main>
-  <footer class="foot"><div class="shell"><p>Lacchi Software prototype. The linked calendar contains fictional events.</p><a href="../../assets/ASSETS.txt">Image and font credits</a></div></footer>
+  <footer class="foot"><div class="shell"><p>Lacchi Software prototype. The sample calendar contains fictional events.</p><a href="../../assets/ASSETS.txt">Image and font credits</a></div></footer>
 </body>
 </html>
