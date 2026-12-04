@@ -2,18 +2,31 @@
 
 for (const comparison of document.querySelectorAll('.comparison')) {
   const range = comparison.querySelector('.comparison-range');
-  const beforeLabel = comparison.querySelector('.label-before');
-  const afterLabel = comparison.querySelector('.label-after');
+  const options = comparison.nextElementSibling;
+  const buttons = options.querySelectorAll('button[data-view]');
 
   const sync = () => {
     const percent = Number(range.value);
     comparison.style.setProperty('--comparison', `${percent}%`);
     range.setAttribute('aria-valuetext', `${percent}% archived homepage, ${100 - percent}% concept`);
-    beforeLabel.hidden = percent < 26;
-    afterLabel.hidden = percent > 74;
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.view === range.value));
+    }
   };
 
   range.addEventListener('input', sync);
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      range.value = button.dataset.view;
+      sync();
+    });
+  }
   sync();
   range.hidden = false;
+  options.hidden = false;
 }
+
+const motionStudy = document.querySelector('.motion-study');
+motionStudy?.addEventListener('toggle', () => {
+  if (!motionStudy.open) motionStudy.querySelector('video').pause();
+});
