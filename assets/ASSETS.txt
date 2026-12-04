@@ -47,103 +47,68 @@ Aerial photograph of the Chandler Fashion Center by Hunter Trick (TrickHunter), 
 Source: https://commons.wikimedia.org/wiki/File:231119-12_Chandler_Fashion_Center.jpg
 License: https://creativecommons.org/licenses/by-sa/4.0/
 
-Visit Chandler redesigns and motion study
-The Visit Chandler wordmarks in the redesigns are exploratory concept identities. Stock and regional imagery is used illustratively. Published screenshots and video frames contain resized, cropped photographs. Any adaptations of ShareAlike photography remain available under the license identified for the original photo.
+Visit Chandler redesign and motion study
+The Visit Chandler wordmark in the redesign is an exploratory concept identity. Stock and regional imagery is used illustratively. Published screenshots and video frames contain resized, cropped photographs. Any adaptations of ShareAlike photography remain available under the license identified for the original photo.
 
 Chandler in Motion
 The opening still is generated with OpenAI ImageGen. The prompt described a fictional street inspired by Downtown Chandler at golden hour, with Sonoran storefronts, palms, outdoor patios and small groups of visitors. It is illustrative imagery. The two other screens use the Sonoran Desert National Monument photo and Downtown Chandler's Overstreet photograph credited above.
 
+Economic Development homepage comparison and new designs
 
-Photo credits for three Visit Chandler tourism design concepts
+previews/economic/current-city-page.webp
+City of Chandler Economic Development page, captured December 4, 2026. Shown for visual comparison with proposed standalone layouts.
+Source: https://www.chandleraz.gov/business/economic-development
 
-The photographs are resized WebP conversions. Some are cropped by the layouts. Regional and stock photographs are illustrative. They do not document an event or imply endorsement by a venue or by the people pictured.
+Chandler in Focus
+The opening illustration was generated with OpenAI ImageGen. It depicts a fictional Sonoran employment campus with modern shade structures, desert landscaping and distant low mountains. The other motion stills use the Chandler manufacturing and Overstreet photographs credited above.
 
-daybreak.webp
-Richard Stephen Haynes, Daybreak at Saguaro National Park East. CC BY-SA 4.0 International.
-Source: https://commons.wikimedia.org/wiki/File:Daybreak_at_Saguaro_National_Park_East.jpg
-License: https://creativecommons.org/licenses/by-sa/4.0/
+Research sources used for the Economic Development concepts
+Employment and Business Districts: https://www.chandleraz.gov/business/economic-development/employment-and-business-districts
+Business Site Selection: https://www.chandleraz.gov/business/economic-development/business-services/site-selection
+Key Industries and Employers: https://www.chandleraz.gov/business/economic-development/key-industries-and-employers
+Market Research, Data and Maps: https://www.chandleraz.gov/business/economic-development/market-research-data-and-maps
+Startup Support and Resources: https://www.chandleraz.gov/business/economic-development/business-services/resources-for-startups
 
-saguaro.webp
-Ray Redstone, Old growth Saguaro Cactus at Sunrise Near Phoenix AZ. CC BY-SA 4.0 International.
-Source: https://commons.wikimedia.org/wiki/File:Old_growth_Saguaro_Cactus_at_Sunrise_Near_Phoenix_AZ.jpg
-License: https://creativecommons.org/licenses/by-sa/4.0/
+Photo credits for Economic Development design concepts
 
-little-explorers.webp
-Josh Willink, Person Holding Toddler Hand. Pexels License.
-Source: https://www.pexels.com/photo/person-holding-toddler-hand-69100/
+The photographs are resized WebP conversions. Some are cropped by the layouts. Stock imagery is illustrative. Photographs do not imply affiliation or endorsement.
+
+planning.webp
+Yan Krukau, Colleagues working Together. Pexels License.
+Source: https://www.pexels.com/photo/colleagues-working-together-7793704/
 License: https://www.pexels.com/license/
 
-railway.webp
-Clay Gilliland, At the Arizona Railway Museum. Chandler, Arizona. CC BY-SA 2.0 Generic.
-Source: https://commons.wikimedia.org/wiki/File:At_the_Arizona_Railway_Museum._Chandler,_Arizona_(13255319374).jpg
-License: https://creativecommons.org/licenses/by-sa/2.0/
+suhwaro.webp
+Marine 69-71 at English Wikipedia, Chandler-Suhwaro Hotel, 2013 photograph. CC BY-SA 3.0 Unported. Photo shows historic Chandler architecture.
+Source: https://commons.wikimedia.org/wiki/File:Chandler-Suhwaro_Hotel.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
 
-stage.webp
-Angélica OG, A Ballet Dancer on Stage. Pexels License.
-Source: https://www.pexels.com/photo/a-ballet-dancer-on-stage-17086279/
+san-marcos.webp
+Marine 69-71 at English Wikipedia, Chandler-San Marcos Hotel, 2013 photograph. CC BY-SA 3.0 Unported. Photo shows historic Chandler architecture.
+Source: https://commons.wikimedia.org/wiki/File:Chandler-San_Marcos_Hotel.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+
+founders.webp
+Ketut Subiyanto, People having a Meeting. Pexels License.
+Source: https://www.pexels.com/photo/people-having-a-meeting-4623461/
 License: https://www.pexels.com/license/
 
-theater.webp
-Monica Silvestre, People at Theater. Pexels License.
-Source: https://www.pexels.com/photo/people-at-theater-713149/
-License: https://www.pexels.com/license/
+Chandler Economic Development homepage design studies · photo credits
 
-ceramics.webp
-Peter Xie, Assorted Ceramic Vases Displayed on Shelves. Pexels License.
-Source: https://www.pexels.com/photo/assorted-ceramic-vases-displayed-on-shelves-37669671/
-License: https://www.pexels.com/license/
+Intel Fab 12, Fab 22 and Fab 32 fabrication facilities in Chandler, Arizona — neepster. Existing image resized, cropped and encoded as WebP under CC BY-SA 2.0 Generic.
+https://commons.wikimedia.org/wiki/File:Intel_Fab_12,_Fab_22,_Fab_32.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
 
-
-Visit Chandler homepage design studies · photo credits
-
-Existing Chandler and Sonoran Desert photos used by these studies
-
-Downtown Chandler's Overstreet development at night, Ariauroic, 2024. Image resized and cropped, CC BY-SA 4.0 International.
-https://commons.wikimedia.org/wiki/File:Downtown_Chandler_in_2024.jpg
-https://creativecommons.org/licenses/by-sa/4.0/
-
-Arizona Avenue near Boston Street, Ixnayonthetimmay. Image resized and cropped, CC BY-SA 3.0 Unported.
+Arizona Avenue near Boston Street, Chandler, Arizona — Ixnayonthetimmay. Existing image resized, cropped and encoded as WebP under CC BY-SA 3.0 Unported.
 https://commons.wikimedia.org/wiki/File:Chandler_AZ_downtown.jpg
 https://creativecommons.org/licenses/by-sa/3.0/
 
-A.J. Chandler Park, Ixnayonthetimmay. Image resized and cropped, CC BY-SA 3.0 Unported.
-https://commons.wikimedia.org/wiki/File:AJ_Chandler_Park.jpg
-https://creativecommons.org/licenses/by-sa/3.0/
-
-Sonoran Desert National Monument, John Craig / Bureau of Land Management Arizona. Resized and cropped, U.S. public domain.
-https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(53723543731).jpg
-https://creativecommons.org/publicdomain/mark/1.0/
-
-The following photos use the Unsplash License and illustrate the subject. They do not show the named Chandler venues or scheduled activities. Photos were resized, encoded as WebP, and visually cropped in the layout.
+open-sign.webp — "A woman is welcoming customers, as the shop is open" by Vitaly Gariev, via Unsplash. Resized and visually cropped. Illustrative photography, not a pictured Chandler business or City endorsement.
+https://unsplash.com/photos/a-woman-is-welcoming-customers-as-the-shop-is-open-HXVO2CE4duA
 https://unsplash.com/license
 
-tacos.webp — "Three tacos are sitting on a plate next to a glass of beer" by We The Creators.
-https://unsplash.com/photos/three-tacos-are-sitting-on-a-plate-next-to-a-glass-of-beer-5mpht0M5H0E
+workshop.webp — "A Woman in a Workshop" by Mikhail Nilov, via Pexels. Resized, visually cropped and encoded as WebP. Illustrative photography, not an identified Chandler job site or program.
+https://www.pexels.com/photo/a-woman-in-a-workshop-9242827/
+https://www.pexels.com/license/
 
-music.webp — "Drummer performing live at Jack Solomons Jazz Club" by Priyanka Chechi.
-https://unsplash.com/photos/drummer-performing-live-at-jack-solomons-jazz-club-xtqHY1M80HQ
-
-cocktail.webp — "A colorful cocktail with orange peel and berries" by Milan Trninic.
-https://unsplash.com/photos/a-colorful-cocktail-with-orange-peel-and-berries-vBZgg3UQKYE
-
-coffee.webp — "Cup of cappuccino" by Shannon Douglas.
-https://unsplash.com/photos/cup-of-cappuccino-3q9FzbvWf9w
-
-market.webp — "A vendor arranges fresh produce at an outdoor market" by Lawrence Chismorie.
-https://unsplash.com/photos/a-vendor-arranges-fresh-produce-at-an-outdoor-market-oKw2DRoL2QM
-
-DM Sans and Fraunces are used under the SIL Open Font License 1.1. License files are in the original site assets directory.
-
-Visit Chandler design studies | Local photography
-
-courtyard.webp
-Fountains in the Courtyard to the San Marcos Hotel by Jamie Kroll.
-Source: https://commons.wikimedia.org/wiki/File:Fountains_in_the_Courtyard_to_the_San_Marcos_Hotel.JPG
-License: Creative Commons Attribution-ShareAlike 3.0 Unported, https://creativecommons.org/licenses/by-sa/3.0/
-Adaptation: resized and encoded as WebP, with responsive CSS cropping under the same license.
-
-arts-night.webp
-Chandler Center for the Arts-Front Entrance Night by Peterwchen.
-Source: https://commons.wikimedia.org/wiki/File:Chandler_Center_for_the_Arts-Front_Entrance_Night.jpg
-License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
-Adaptation: resized and encoded as WebP, with responsive CSS cropping.
+DM Sans and Fraunces are used under the SIL Open Font License 1.1 and sourced from the existing site assets.

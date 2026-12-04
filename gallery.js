@@ -8,7 +8,7 @@ for (const comparison of document.querySelectorAll('.comparison')) {
   const sync = () => {
     const percent = Number(range.value);
     comparison.style.setProperty('--comparison', `${percent}%`);
-    range.setAttribute('aria-valuetext', `${percent}% archived homepage, ${100 - percent}% concept`);
+    range.setAttribute('aria-valuetext', `${percent}% ${comparison.dataset.reference}, ${100 - percent}% concept`);
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.view === range.value));
     }
@@ -26,7 +26,8 @@ for (const comparison of document.querySelectorAll('.comparison')) {
   options.hidden = false;
 }
 
-const motionStudy = document.querySelector('.motion-study');
-motionStudy?.addEventListener('toggle', () => {
-  if (!motionStudy.open) motionStudy.querySelector('video').pause();
-});
+for (const motionStudy of document.querySelectorAll('.motion-study')) {
+  motionStudy.addEventListener('toggle', () => {
+    if (!motionStudy.open) motionStudy.querySelector('video').pause();
+  });
+}
