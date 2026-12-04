@@ -42,6 +42,9 @@ a:focus-visible, main:focus-visible { outline: 3px solid var(--rust); outline-of
 .eyebrow { color: var(--rust); font-size: 11px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
 h1 { margin-block: 14px 18px; font-size: clamp(50px, 6.55vw, 94px); }
 h1 span { display: block; font-size: .74em; }
+@media (min-width: 1100px) {
+  h1 span { font-size: .66em; }
+}
 .lede { max-width: 44ch; color: var(--muted); font-size: clamp(17px, 1.5vw, 21px); }
 .preview-note { max-width: 54ch; margin-top: 20px; padding: 10px 14px; border-left: 3px solid var(--green); background: #e7ece3; color: var(--ink); }
 .preview-note strong { display: block; margin-bottom: 3px; font-size: 14px; }
@@ -70,7 +73,7 @@ h1 span { display: block; font-size: .74em; }
 .tag { font-size: 11px; text-transform: uppercase; font-weight: 700; letter-spacing: .09em; color: var(--rust); }
 .concept h3 { font-size: clamp(25px, 3vw, 39px); }
 .concept-body > p:last-of-type { color: var(--muted); }
-.comparison { --comparison: 50%; position: relative; isolation: isolate; aspect-ratio: 880 / 534; overflow: hidden; border-bottom: 1px solid var(--rule); background: #e8e6d9; }
+.comparison { --comparison: 30%; position: relative; isolation: isolate; aspect-ratio: 880 / 534; overflow: hidden; border-bottom: 1px solid var(--rule); background: #e8e6d9; }
 .comparison > img { position: absolute; inset: 0; height: 100%; border: 0; pointer-events: none; user-select: none; }
 .comparison [data-side='after'] { clip-path: inset(0 0 0 var(--comparison)); }
 .comparison-label { position: absolute; z-index: 1; top: 10px; padding: 3px 8px; border-radius: 3px; font-size: 12px; font-weight: 700; background: #1b2923; color: #fffdf7; pointer-events: none; }
