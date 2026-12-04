@@ -8,6 +8,7 @@
   <meta name="description" content="Eight homepage concepts for Chandler’s tourism and Economic Development websites, by Lacchi Software.">
   <title>Chandler Website Concepts | Lacchi Software</title>
   <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -21,14 +22,14 @@
     <section class="wrap opening" aria-labelledby="gallery-title">
       <div class="intro">
         <p class="eyebrow">Chandler website design study</p>
-        <h1 id="gallery-title">Two websites.<br>Eight directions.</h1>
-        <p class="lede">Explore four concepts for Visit Chandler and four for a new Economic Development website.</p>
+        <h1 id="gallery-title">Two websites. <span>Unlimited possibilities.</span></h1>
+        <p class="lede">See what Chandler’s websites could become. These eight homepage concepts explore different ways to serve visitors and businesses.</p>
         <div class="preview-note">
           <strong>Concepts for review</strong>
-          <p>These prototypes show how Lacchi Software can build and support both sites. The final designs, content and integrations would be agreed with Chandler during discovery.</p>
+          <p>These examples show how Lacchi Software can design, build and support both sites. We’d shape the final designs, content and integrations with Chandler during discovery.</p>
         </div>
         <div class="intro-links">
-          <a class="button" href="#tourism">Explore the concepts <span aria-hidden="true">↓</span></a>
+          <a class="button" href="#tourism">Compare the concepts <span aria-hidden="true">↓</span></a>
         </div>
       </div>
 
@@ -46,26 +47,51 @@
     <section class="set wrap" id="tourism" aria-labelledby="tourism-heading">
       <header class="set-heading">
         <div><p class="eyebrow">Existing website redesign</p><h2 id="tourism-heading">Visit Chandler</h2></div>
-        <p>Four ways to help visitors make a plan.</p>
+        <p id="comparison-help">Drag each divider to compare the before and after images. You can also use the arrow keys.</p>
       </header>
       <div class="concept-grid">
-        <a class="concept" href="concepts/visit/weekend.html">
-          <img src="assets/previews/visit-weekend.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Event discovery</p><h3>The Chandler Weekend</h3><p>Start with dates and find something worth going out for.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/visit/desert.html">
-          <img src="assets/previews/visit-desert.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Outdoor itineraries</p><h3>Desert Days</h3><p>Build a day around trails, parks and time outdoors.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/visit/family.html">
-          <img src="assets/previews/visit-family.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Family trip planning</p><h3>Chandler With Kids</h3><p>Choose activities by weather, energy level and the time you have.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/visit/gather.html">
-          <img src="assets/previews/visit-gather.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Meetings and groups</p><h3>Meet in Chandler</h3><p>Put venue needs and group itineraries within easy reach.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
+        <article class="concept" aria-labelledby="weekend-title">
+          <div class="comparison">
+            <img data-side="before" src="assets/previews/visit-before.webp" width="880" height="534" alt="Archived Visit Chandler homepage from December 2025">
+            <img data-side="after" src="assets/previews/visit-weekend.webp" width="880" height="534" alt="Concept with a prominent weekend events callout beside a downtown Chandler photo">
+            <span class="comparison-label label-before" aria-hidden="true">Before</span><span class="comparison-label label-after" aria-hidden="true">Concept</span>
+            <span class="comparison-divider" aria-hidden="true"></span><span class="comparison-handle" aria-hidden="true">↔</span>
+            <input class="comparison-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the archived homepage and The Chandler Weekend" aria-describedby="comparison-help" hidden>
+          </div>
+          <div class="concept-body"><p class="tag">Event discovery</p><h3 id="weekend-title">The Chandler Weekend</h3><p>Start with dates and find something worth going out for.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="desert-title">
+          <div class="comparison">
+            <img data-side="before" src="assets/previews/visit-before.webp" width="880" height="534" alt="Archived Visit Chandler homepage from December 2025">
+            <img data-side="after" src="assets/previews/visit-desert.webp" width="880" height="534" alt="Concept with a wide desert landscape and an outdoor itinerary">
+            <span class="comparison-label label-before" aria-hidden="true">Before</span><span class="comparison-label label-after" aria-hidden="true">Concept</span>
+            <span class="comparison-divider" aria-hidden="true"></span><span class="comparison-handle" aria-hidden="true">↔</span>
+            <input class="comparison-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the archived homepage and Desert Days" aria-describedby="comparison-help" hidden>
+          </div>
+          <div class="concept-body"><p class="tag">Outdoor itineraries</p><h3 id="desert-title">Desert Days</h3><p>Build a day around trails, parks and time outdoors.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="family-title">
+          <div class="comparison">
+            <img data-side="before" src="assets/previews/visit-before.webp" width="880" height="534" alt="Archived Visit Chandler homepage from December 2025">
+            <img data-side="after" src="assets/previews/visit-family.webp" width="880" height="534" alt="Yellow family outing concept with park and cactus photos beside the headline">
+            <span class="comparison-label label-before" aria-hidden="true">Before</span><span class="comparison-label label-after" aria-hidden="true">Concept</span>
+            <span class="comparison-divider" aria-hidden="true"></span><span class="comparison-handle" aria-hidden="true">↔</span>
+            <input class="comparison-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the archived homepage and Chandler With Kids" aria-describedby="comparison-help" hidden>
+          </div>
+          <div class="concept-body"><p class="tag">Family trip planning</p><h3 id="family-title">Chandler With Kids</h3><p>Choose activities by weather, energy level and the time you have.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="gather-title">
+          <div class="comparison">
+            <img data-side="before" src="assets/previews/visit-before.webp" width="880" height="534" alt="Archived Visit Chandler homepage from December 2025">
+            <img data-side="after" src="assets/previews/visit-gather.webp" width="880" height="534" alt="Dark green concept leading with meetings and tournament planning">
+            <span class="comparison-label label-before" aria-hidden="true">Before</span><span class="comparison-label label-after" aria-hidden="true">Concept</span>
+            <span class="comparison-divider" aria-hidden="true"></span><span class="comparison-handle" aria-hidden="true">↔</span>
+            <input class="comparison-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the archived homepage and Meet in Chandler" aria-describedby="comparison-help" hidden>
+          </div>
+          <div class="concept-body"><p class="tag">Meetings and groups</p><h3 id="gather-title">Meet in Chandler</h3><p>Put venue needs and group itineraries within easy reach.</p></div>
+        </article>
       </div>
+      <p class="comparison-source">Before images use an <a href="https://tmng-al.uspto.gov/resting2/api/casedoc/cms/case/99321938/office-action/OfficeAction8103413.pdf#page=10">archived Visit Chandler homepage from December 22, 2025</a>. <a href="https://www.visitchandler.com/">View the live site</a>.</p>
     </section>
 
     <section class="set wrap" id="economic" aria-labelledby="economic-heading">
@@ -74,22 +100,22 @@
         <p>Four ways to connect businesses with the information they need.</p>
       </header>
       <div class="concept-grid">
-        <a class="concept" href="concepts/business/sites.html">
-          <img src="assets/previews/business-sites.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Site selection</p><h3>Find Your Next Site</h3><p>Lead with available properties and the details that shape a shortlist.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/business/industry.html">
-          <img src="assets/previews/business-industry.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Industry and relocation</p><h3>Build What’s Next</h3><p>Organize the story around industries, talent and expansion decisions.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/business/grow.html">
-          <img src="assets/previews/business-grow.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Business services</p><h3>Start Here. Grow Here.</h3><p>Give local operators a clear route from an idea to practical support.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
-        <a class="concept" href="concepts/business/data.html">
-          <img src="assets/previews/business-data.webp" width="880" height="534" alt="" loading="lazy" decoding="async">
-          <div class="concept-body"><p class="tag">Market intelligence</p><h3>Chandler Market Brief</h3><p>Put district comparisons and research tools on the homepage.</p><span class="arrow" aria-hidden="true">↗</span></div>
-        </a>
+        <article class="concept" aria-labelledby="sites-title">
+          <img src="assets/previews/business-sites.webp" width="880" height="534" alt="Site selection concept with a large search callout and a downtown photo" loading="lazy" decoding="async">
+          <div class="concept-body"><p class="tag">Site selection</p><h3 id="sites-title">Find Your Next Site</h3><p>Lead with available properties and the details that shape a shortlist.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="industry-title">
+          <img src="assets/previews/business-industry.webp" width="880" height="534" alt="Industry concept with a full-width aerial image of Chandler’s semiconductor facilities" loading="lazy" decoding="async">
+          <div class="concept-body"><p class="tag">Industry and relocation</p><h3 id="industry-title">Build What’s Next</h3><p>Organize the story around industries, talent and expansion decisions.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="grow-title">
+          <img src="assets/previews/business-grow.webp" width="880" height="534" alt="Small-business concept with an arched downtown photo and an opening-a-business callout" loading="lazy" decoding="async">
+          <div class="concept-body"><p class="tag">Business services</p><h3 id="grow-title">Start Here. Grow Here.</h3><p>Give local operators a clear route from an idea to practical support.</p></div>
+        </article>
+        <article class="concept" aria-labelledby="data-title">
+          <img src="assets/previews/business-data.webp" width="880" height="534" alt="Editorial market brief with an aerial photo of Chandler and a district comparison panel" loading="lazy" decoding="async">
+          <div class="concept-body"><p class="tag">Market intelligence</p><h3 id="data-title">Chandler Market Brief</h3><p>Put district comparisons and research tools on the homepage.</p></div>
+        </article>
       </div>
     </section>
 

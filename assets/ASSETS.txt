@@ -1,5 +1,9 @@
 Chandler portfolio prototype asset credits
 
+previews/visit-before.webp
+Archived Visit Chandler homepage captured December 22, 2025. Shown for before-and-after comparison. Cropped from page 10 of a public USPTO record.
+Source: https://tmng-al.uspto.gov/resting2/api/casedoc/cms/case/99321938/office-action/OfficeAction8103413.pdf#page=10
+
 Photos illustrate the region and do not depict the fictional events or sites in this prototype. All photos were resized, center-cropped and encoded as WebP.
 
 hero.webp
