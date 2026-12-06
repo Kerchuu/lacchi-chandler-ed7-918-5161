@@ -66,21 +66,19 @@ h1 span { display: block; font-size: .74em; }
 .set-heading { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px 30px; margin-bottom: 26px; }
 .set-heading h2 { margin-top: 6px; font-size: clamp(38px, 5.4vw, 71px); }
 .set-heading > p { max-width: 33ch; color: var(--muted); }
-.concept-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(15px, 2.3vw, 31px); }
 .concept { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); background: var(--panel); }
 .concept img { width: 100%; height: auto; aspect-ratio: 880 / 534; object-fit: cover; object-position: top; border-bottom: 1px solid var(--rule); background: #e8e6d9; }
 .concept-body { display: grid; gap: 5px; flex: 1; padding: 19px 20px 22px; }
 .tag { font-size: 11px; text-transform: uppercase; font-weight: 700; letter-spacing: .09em; color: var(--rust); }
 .concept h3 { font-size: clamp(25px, 3vw, 39px); }
 .concept-body > p:last-of-type { color: var(--muted); }
-.tourism-feature { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); }
-.tourism-feature .concept-detail { align-self: center; }
-.tourism-feature .concept-body { padding: 24px clamp(20px, 3vw, 38px); }
-.tourism-feature .motion-study { margin-inline: clamp(20px, 3vw, 38px); padding-inline: 0; }
-.tourism-feature .comparison-media { border-inline-end: 1px solid var(--rule); }
-.tourism-feature .comparison-options { border-bottom: 0; }
+.single-concept { display: grid; grid-template-columns: minmax(0, 2.05fr) minmax(0, 1fr); }
+.single-concept .concept-detail { align-self: center; }
+.single-concept .concept-body { padding: 24px clamp(20px, 3vw, 38px); }
+.single-concept .motion-study { margin-inline: clamp(20px, 3vw, 38px); padding-inline: 0; }
+.single-concept .comparison-media { border-inline-end: 1px solid var(--rule); }
+.single-concept .comparison-options { border-bottom: 0; }
 .sample-banner { padding: 9px clamp(13px, 2.2vw, 22px); border-bottom: 1px solid var(--rule); background: #e7ece3; color: var(--green); font-size: 14px; font-weight: 700; }
-.economic-grid { align-items: start; }
 .comparison { --comparison: 0%; position: relative; isolation: isolate; aspect-ratio: 8 / 5; overflow: hidden; border-bottom: 1px solid var(--rule); background: #e8e6d9; }
 .comparison > img { position: absolute; inset: 0; height: 100%; border: 0; pointer-events: none; user-select: none; }
 .comparison [data-side='after'] { clip-path: inset(0 0 0 var(--comparison)); }
@@ -138,9 +136,8 @@ h1 span { display: block; font-size: .74em; }
 @media (max-width: 650px) {
   .wrap { width: calc(100% - 34px); }
   .topbar-inner { min-height: 58px; }
-  .opening, .concept-grid, .code-grid { grid-template-columns: minmax(0, 1fr); }
-  .tourism-feature { grid-template-columns: minmax(0, 1fr); }
-  .tourism-feature .comparison-media { border-inline-end: 0; border-bottom: 1px solid var(--rule); }
+  .opening, .code-grid, .single-concept { grid-template-columns: minmax(0, 1fr); }
+  .single-concept .comparison-media { border-inline-end: 0; border-bottom: 1px solid var(--rule); }
   .opening { padding-block: 39px; }
   h1 { font-size: clamp(47px, 11vw, 68px); }
   .set-heading { margin-bottom: 17px; }

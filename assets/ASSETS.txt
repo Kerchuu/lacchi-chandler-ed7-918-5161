@@ -47,68 +47,56 @@ Aerial photograph of the Chandler Fashion Center by Hunter Trick (TrickHunter), 
 Source: https://commons.wikimedia.org/wiki/File:231119-12_Chandler_Fashion_Center.jpg
 License: https://creativecommons.org/licenses/by-sa/4.0/
 
-Visit Chandler redesign and motion study
-The Visit Chandler wordmark in the redesign is an exploratory concept identity. Stock and regional imagery is used illustratively. Published screenshots and video frames contain resized, cropped photographs. Any adaptations of ShareAlike photography remain available under the license identified for the original photo.
-
-Chandler in Motion
-The opening still is generated with OpenAI ImageGen. The prompt described a fictional street inspired by Downtown Chandler at golden hour, with Sonoran storefronts, palms, outdoor patios and small groups of visitors. It is illustrative imagery. The two other screens use the Sonoran Desert National Monument photo and Downtown Chandler's Overstreet photograph credited above.
-
-Economic Development homepage comparison and new designs
-
+Economic Development reference capture
 previews/economic/current-city-page.webp
-City of Chandler Economic Development page, captured December 4, 2026. Shown for visual comparison with proposed standalone layouts.
+City of Chandler Economic Development page, captured December 4, 2026 for comparison.
 Source: https://www.chandleraz.gov/business/economic-development
 
-Chandler in Focus
-The opening illustration was generated with OpenAI ImageGen. It depicts a fictional Sonoran employment campus with modern shade structures, desert landscaping and distant low mountains. The other motion stills use the Chandler manufacturing and Overstreet photographs credited above.
+Chandler in Motion · Visit Chandler homepage concept by Lacchi Software
 
-Research sources used for the Economic Development concepts
-Employment and Business Districts: https://www.chandleraz.gov/business/economic-development/employment-and-business-districts
-Business Site Selection: https://www.chandleraz.gov/business/economic-development/business-services/site-selection
-Key Industries and Employers: https://www.chandleraz.gov/business/economic-development/key-industries-and-employers
-Market Research, Data and Maps: https://www.chandleraz.gov/business/economic-development/market-research-data-and-maps
-Startup Support and Resources: https://www.chandleraz.gov/business/economic-development/business-services/resources-for-startups
+Three fictional scenes were created with OpenAI ImageGen as clearly labeled editorial illustrations. They depict no identified Chandler event, participant, shop or venue.
 
-Photo credits for Economic Development design concepts
+market-day.webp: Visitors browsing outdoor flower and produce stalls in a sunny fictional streetscape inspired by downtown Chandler, Arizona.
+park-ride.webp: Three people on bicycles near a lake and paved path in a fictional Sonoran urban park.
+art-walk.webp: Visitors talking with a local artist during a fictional Southwest outdoor art walk.
 
-The photographs are resized WebP conversions. Some are cropped by the layouts. Stock imagery is illustrative. Photographs do not imply affiliation or endorsement.
+The itinerary uses real regional photographs from the existing asset library. These photographs are separate from the fictional hero scenes.
 
-planning.webp
-Yan Krukau, Colleagues working Together. Pexels License.
-Source: https://www.pexels.com/photo/colleagues-working-together-7793704/
-License: https://www.pexels.com/license/
-
-suhwaro.webp
-Marine 69-71 at English Wikipedia, Chandler-Suhwaro Hotel, 2013 photograph. CC BY-SA 3.0 Unported. Photo shows historic Chandler architecture.
-Source: https://commons.wikimedia.org/wiki/File:Chandler-Suhwaro_Hotel.jpg
-License: https://creativecommons.org/licenses/by-sa/3.0/
-
-san-marcos.webp
-Marine 69-71 at English Wikipedia, Chandler-San Marcos Hotel, 2013 photograph. CC BY-SA 3.0 Unported. Photo shows historic Chandler architecture.
-Source: https://commons.wikimedia.org/wiki/File:Chandler-San_Marcos_Hotel.jpg
-License: https://creativecommons.org/licenses/by-sa/3.0/
-
-founders.webp
-Ketut Subiyanto, People having a Meeting. Pexels License.
-Source: https://www.pexels.com/photo/people-having-a-meeting-4623461/
-License: https://www.pexels.com/license/
-
-Chandler Economic Development homepage design studies · photo credits
-
-Intel Fab 12, Fab 22 and Fab 32 fabrication facilities in Chandler, Arizona — neepster. Existing image resized, cropped and encoded as WebP under CC BY-SA 2.0 Generic.
-https://commons.wikimedia.org/wiki/File:Intel_Fab_12,_Fab_22,_Fab_32.jpg
-https://creativecommons.org/licenses/by-sa/2.0/
-
-Arizona Avenue near Boston Street, Chandler, Arizona — Ixnayonthetimmay. Existing image resized, cropped and encoded as WebP under CC BY-SA 3.0 Unported.
-https://commons.wikimedia.org/wiki/File:Chandler_AZ_downtown.jpg
+A.J. Chandler Park, Downtown Chandler, by Ixnayonthetimmay. Resized and cropped. CC BY-SA 3.0 Unported.
+https://commons.wikimedia.org/wiki/File:AJ_Chandler_Park.jpg
 https://creativecommons.org/licenses/by-sa/3.0/
 
-open-sign.webp — "A woman is welcoming customers, as the shop is open" by Vitaly Gariev, via Unsplash. Resized and visually cropped. Illustrative photography, not a pictured Chandler business or City endorsement.
-https://unsplash.com/photos/a-woman-is-welcoming-customers-as-the-shop-is-open-HXVO2CE4duA
-https://unsplash.com/license
+Sonoran Desert National Monument, Arizona, by John Craig / Bureau of Land Management Arizona. Resized and cropped. U.S. public domain.
+https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(53723543731).jpg
+https://creativecommons.org/publicdomain/mark/1.0/
 
-workshop.webp — "A Woman in a Workshop" by Mikhail Nilov, via Pexels. Resized, visually cropped and encoded as WebP. Illustrative photography, not an identified Chandler job site or program.
-https://www.pexels.com/photo/a-woman-in-a-workshop-9242827/
-https://www.pexels.com/license/
+Downtown Chandler's Overstreet development at night, by Ariauroic. Resized and cropped. CC BY-SA 4.0 International.
+https://commons.wikimedia.org/wiki/File:Downtown_Chandler_in_2024.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
 
-DM Sans and Fraunces are used under the SIL Open Font License 1.1 and sourced from the existing site assets.
+Itinerary links to official City or local organizer resources. Chandler's dates, closures, and availability are maintained on those websites.
+
+Chandler in Focus | Photo and data credits
+
+ocotillo.webp
+Ocotillo Corporate Center, Chandler, Arizona, by Mark S. Süever (2012).
+Source: https://commons.wikimedia.org/wiki/File:Ocotillo_Corporate_Center_-_panoramio.jpg
+License: Creative Commons Attribution 3.0 Unported, https://creativecommons.org/licenses/by/3.0/
+Adaptation: resized and encoded as WebP, with a responsive display crop.
+
+The optional views use existing asset files. Their credits are below.
+
+workshop.webp
+A Woman in a Workshop by Mikhail Nilov. The photograph illustrates workforce training.
+Source: https://www.pexels.com/photo/a-woman-in-a-workshop-9242827/
+License: Pexels License, https://www.pexels.com/license/
+Adaptation: resized, cropped and encoded as WebP.
+
+business-downtown.webp
+Downtown Chandler's Overstreet development, by Ariauroic (2024).
+Source: https://commons.wikimedia.org/wiki/File:Downtown_Chandler_in_2024.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/
+Adaptation: resized, cropped and encoded as WebP under the same license.
+
+The City of Chandler Employment & Business Districts page reports 132,070 citywide jobs from the Maricopa Association of Governments 2025 Employer Database and identifies five districts.
+Source: https://www.chandleraz.gov/business/economic-development/employment-and-business-districts
